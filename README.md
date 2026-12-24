@@ -16,7 +16,7 @@
 
 - 🎓 **BSc Information Technology** graduate and 2027 honours student at NWU Potchefstroom, with a strong academic record.
 - 🏠 **Self-Hosting** — Jellyfin, Zabbix, Pterodactyl — previously exposed via Cloudflare Tunnels.
-- 🐍 **Django** is my go-to stack for personal projects.
+- 🐍 **Django + React/Vite** is my go-to stack for personal projects.
 - 👷 Former **IT Support Technician** (ICT-S, White River) **Network Infrastructure Project Lead** (Effektus / Eduvos).
 ---
 
